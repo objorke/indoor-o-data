@@ -3538,6 +3538,22 @@
         {
           "className": "D16",
           "courseName": "Bana 2"
+        },
+        {
+          "className": "Svår",
+          "courseName": "Bana 1"
+        },
+        {
+          "className": "D45",
+          "courseName": "Bana 2"
+        },
+        {
+          "className": "H45",
+          "courseName": "Bana 2"
+        },
+        {
+          "className": "Medelsvår",
+          "courseName": "Bana 2"
         }
       ],
       "customRoutes": [
