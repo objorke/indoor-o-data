@@ -4409,9 +4409,9 @@
         {
           "from": "1066",
           "to": "1067",
-          "label": "S",
+          "label": "L",
           "type": "edge",
-          "reverseLabel": "s",
+          "reverseLabel": "l",
           "ignoreLength": true
         },
         {
