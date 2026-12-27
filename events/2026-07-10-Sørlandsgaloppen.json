@@ -4574,7 +4574,7 @@
       "customRoutes": [
         {
           "id": "route-1795936918769",
-          "name": "Øystein B",
+          "name": "Route 1",
           "courseId": "11343c32-50a7-47af-a7b9-7a5b28d835af",
           "legs": [
             {
@@ -5076,7 +5076,7 @@
         },
         {
           "id": "route-1795937379819",
-          "name": "Aron B",
+          "name": "Route 2",
           "courseId": "11343c32-50a7-47af-a7b9-7a5b28d835af",
           "legs": [
             {
