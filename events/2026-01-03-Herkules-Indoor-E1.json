@@ -4200,14 +4200,15 @@
           "label": "D",
           "type": "edge",
           "reverseLabel": "d",
-          "ignoreLength": true
+          "ignoreLength": true,
+          "edgeLength": 0
         },
         {
           "from": "1013",
           "to": "1016",
-          "label": "S",
+          "label": "G",
           "type": "edge",
-          "reverseLabel": "s",
+          "reverseLabel": "g",
           "ignoreLength": true,
           "edgeLength": 0
         },
