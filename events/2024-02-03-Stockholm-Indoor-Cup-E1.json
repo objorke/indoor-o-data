@@ -15,61 +15,31 @@
               "controlId": "S"
             },
             {
-              "controlId": "31"
+              "controlId": "64"
             },
             {
               "controlId": "32"
             },
             {
-              "controlId": "33"
+              "controlId": "76"
             },
             {
-              "controlId": "34"
+              "controlId": "33"
             },
             {
               "controlId": "35"
             },
             {
+              "controlId": "74"
+            },
+            {
               "controlId": "36"
             },
             {
-              "controlId": "37"
+              "controlId": "88"
             },
             {
-              "controlId": "38"
-            },
-            {
-              "controlId": "39"
-            },
-            {
-              "controlId": "40"
-            },
-            {
-              "controlId": "41"
-            },
-            {
-              "controlId": "42"
-            },
-            {
-              "controlId": "43"
-            },
-            {
-              "controlId": "44"
-            },
-            {
-              "controlId": "45"
-            },
-            {
-              "controlId": "46"
-            },
-            {
-              "controlId": "47"
-            },
-            {
-              "controlId": "48"
-            },
-            {
-              "controlId": "49"
+              "controlId": "96"
             },
             {
               "controlId": "50"
@@ -78,28 +48,58 @@
               "controlId": "51"
             },
             {
+              "controlId": "106"
+            },
+            {
               "controlId": "52"
             },
             {
-              "controlId": "53"
+              "controlId": "34"
             },
             {
-              "controlId": "54"
+              "controlId": "42"
             },
             {
-              "controlId": "55"
+              "controlId": "107"
             },
             {
-              "controlId": "56"
+              "controlId": "101"
             },
             {
-              "controlId": "57"
+              "controlId": "85"
             },
             {
-              "controlId": "58"
+              "controlId": "48"
             },
             {
-              "controlId": "59"
+              "controlId": "63"
+            },
+            {
+              "controlId": "72"
+            },
+            {
+              "controlId": "102"
+            },
+            {
+              "controlId": "93"
+            },
+            {
+              "controlId": "94"
+            },
+            {
+              "controlId": "95"
+            },
+            {
+              "controlId": "81"
+            },
+            {
+              "controlId": "37"
+            },
+            {
+              "controlId": "69"
+            },
+            {
+              "controlId": "100"
             },
             {
               "controlId": "60"
@@ -120,7 +120,7 @@
           }
         },
         {
-          "id": "31",
+          "id": "64",
           "type": "control",
           "mapPosition": {
             "x": 241.4563690492121,
@@ -136,7 +136,7 @@
           }
         },
         {
-          "id": "33",
+          "id": "76",
           "type": "control",
           "mapPosition": {
             "x": 307.849974427131,
@@ -144,7 +144,7 @@
           }
         },
         {
-          "id": "34",
+          "id": "33",
           "type": "control",
           "mapPosition": {
             "x": 311.0985912040322,
@@ -160,7 +160,7 @@
           }
         },
         {
-          "id": "36",
+          "id": "74",
           "type": "control",
           "mapPosition": {
             "x": 386.7361896462458,
@@ -168,7 +168,7 @@
           }
         },
         {
-          "id": "37",
+          "id": "36",
           "type": "control",
           "mapPosition": {
             "x": 332.1655830964359,
@@ -176,7 +176,7 @@
           }
         },
         {
-          "id": "38",
+          "id": "88",
           "type": "control",
           "mapPosition": {
             "x": 144.19075276133304,
@@ -184,7 +184,7 @@
           }
         },
         {
-          "id": "39",
+          "id": "96",
           "type": "control",
           "mapPosition": {
             "x": 171.85012602601182,
@@ -192,7 +192,7 @@
           }
         },
         {
-          "id": "40",
+          "id": "50",
           "type": "control",
           "mapPosition": {
             "x": 217.29881583985176,
@@ -200,7 +200,7 @@
           }
         },
         {
-          "id": "41",
+          "id": "51",
           "type": "control",
           "mapPosition": {
             "x": 276.87825681145546,
@@ -208,7 +208,7 @@
           }
         },
         {
-          "id": "42",
+          "id": "106",
           "type": "control",
           "mapPosition": {
             "x": 346.638676797645,
@@ -216,7 +216,7 @@
           }
         },
         {
-          "id": "43",
+          "id": "52",
           "type": "control",
           "mapPosition": {
             "x": 278.74578390728493,
@@ -224,7 +224,7 @@
           }
         },
         {
-          "id": "44",
+          "id": "34",
           "type": "control",
           "mapPosition": {
             "x": 375.3834391348551,
@@ -232,7 +232,7 @@
           }
         },
         {
-          "id": "45",
+          "id": "42",
           "type": "control",
           "mapPosition": {
             "x": 362.34858520694314,
@@ -240,7 +240,7 @@
           }
         },
         {
-          "id": "46",
+          "id": "107",
           "type": "control",
           "mapPosition": {
             "x": 298.2360457229776,
@@ -248,7 +248,7 @@
           }
         },
         {
-          "id": "47",
+          "id": "101",
           "type": "control",
           "mapPosition": {
             "x": 220.94593618634283,
@@ -256,7 +256,7 @@
           }
         },
         {
-          "id": "48",
+          "id": "85",
           "type": "control",
           "mapPosition": {
             "x": 140.99151394425223,
@@ -264,7 +264,7 @@
           }
         },
         {
-          "id": "49",
+          "id": "48",
           "type": "control",
           "mapPosition": {
             "x": 148.4779447268525,
@@ -272,7 +272,7 @@
           }
         },
         {
-          "id": "50",
+          "id": "63",
           "type": "control",
           "mapPosition": {
             "x": 160.09234526214846,
@@ -280,7 +280,7 @@
           }
         },
         {
-          "id": "51",
+          "id": "72",
           "type": "control",
           "mapPosition": {
             "x": 150.32686453920883,
@@ -288,7 +288,7 @@
           }
         },
         {
-          "id": "52",
+          "id": "102",
           "type": "control",
           "mapPosition": {
             "x": 141.0120983111741,
@@ -296,7 +296,7 @@
           }
         },
         {
-          "id": "53",
+          "id": "93",
           "type": "control",
           "mapPosition": {
             "x": 146.27043408506466,
@@ -304,7 +304,7 @@
           }
         },
         {
-          "id": "54",
+          "id": "94",
           "type": "control",
           "mapPosition": {
             "x": 158.74020177743375,
@@ -312,7 +312,7 @@
           }
         },
         {
-          "id": "55",
+          "id": "95",
           "type": "control",
           "mapPosition": {
             "x": 167.60425351056355,
@@ -320,7 +320,7 @@
           }
         },
         {
-          "id": "56",
+          "id": "81",
           "type": "control",
           "mapPosition": {
             "x": 138.1735510016676,
@@ -328,7 +328,7 @@
           }
         },
         {
-          "id": "57",
+          "id": "37",
           "type": "control",
           "mapPosition": {
             "x": 121.01689516729213,
@@ -336,7 +336,7 @@
           }
         },
         {
-          "id": "58",
+          "id": "69",
           "type": "control",
           "mapPosition": {
             "x": 162.82653502506102,
@@ -344,7 +344,7 @@
           }
         },
         {
-          "id": "59",
+          "id": "100",
           "type": "control",
           "mapPosition": {
             "x": 237.50761865110468,
@@ -2767,6 +2767,7 @@
           "to": "1061",
           "label": "G",
           "type": "edge",
+          "edgeLength": 55.403018526672646,
           "reverseLabel": "g",
           "ignoreLength": true
         },
@@ -2776,7 +2777,8 @@
           "label": "T",
           "type": "edge",
           "reverseLabel": "t",
-          "ignoreLength": true
+          "ignoreLength": true,
+          "edgeLength": 0
         },
         {
           "from": "1064",
@@ -2784,7 +2786,8 @@
           "label": "S",
           "type": "edge",
           "reverseLabel": "s",
-          "ignoreLength": true
+          "ignoreLength": true,
+          "edgeLength": 0
         },
         {
           "from": "1066",
@@ -2922,7 +2925,7 @@
           "type": "edge"
         },
         {
-          "from": "49",
+          "from": "48",
           "to": "1086",
           "label": "",
           "type": "edge"
@@ -2935,7 +2938,7 @@
         },
         {
           "from": "1087",
-          "to": "48",
+          "to": "85",
           "label": "",
           "type": "edge"
         },
@@ -3248,18 +3251,18 @@
         },
         {
           "from": "1127",
-          "to": "59",
+          "to": "100",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "59",
+          "from": "100",
           "to": "60",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "40",
+          "from": "50",
           "to": "1130",
           "label": "",
           "type": "edge"
@@ -3271,7 +3274,7 @@
           "type": "edge"
         },
         {
-          "from": "40",
+          "from": "50",
           "to": "1131",
           "label": "",
           "type": "edge"
@@ -3308,7 +3311,7 @@
           "type": "edge"
         },
         {
-          "from": "58",
+          "from": "69",
           "to": "1135",
           "label": "",
           "type": "edge"
@@ -3350,7 +3353,7 @@
           "type": "edge"
         },
         {
-          "from": "54",
+          "from": "94",
           "to": "1139",
           "label": "",
           "type": "edge"
@@ -3387,7 +3390,7 @@
         },
         {
           "from": "1144",
-          "to": "50",
+          "to": "63",
           "label": "",
           "type": "edge"
         },
@@ -3441,12 +3444,12 @@
         },
         {
           "from": "1152",
-          "to": "55",
+          "to": "95",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "55",
+          "from": "95",
           "to": "1153",
           "label": "",
           "type": "edge"
@@ -3555,12 +3558,12 @@
         },
         {
           "from": "1169",
-          "to": "53",
+          "to": "93",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "53",
+          "from": "93",
           "to": "1170",
           "label": "",
           "type": "edge"
@@ -3579,12 +3582,12 @@
         },
         {
           "from": "1172",
-          "to": "38",
+          "to": "88",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "38",
+          "from": "88",
           "to": "1173",
           "label": "",
           "type": "edge"
@@ -3597,12 +3600,12 @@
         },
         {
           "from": "1174",
-          "to": "52",
+          "to": "102",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "52",
+          "from": "102",
           "to": "1175",
           "label": "",
           "type": "edge"
@@ -3658,12 +3661,12 @@
         },
         {
           "from": "1182",
-          "to": "51",
+          "to": "72",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "51",
+          "from": "72",
           "to": "1183",
           "label": "",
           "type": "edge"
@@ -3820,7 +3823,7 @@
         },
         {
           "from": "1202",
-          "to": "56",
+          "to": "81",
           "label": "",
           "type": "edge"
         },
@@ -3836,7 +3839,7 @@
         },
         {
           "from": "1204",
-          "to": "56",
+          "to": "81",
           "label": "",
           "type": "edge"
         },
@@ -3847,7 +3850,7 @@
           "type": "edge"
         },
         {
-          "from": "57",
+          "from": "37",
           "to": "1206",
           "label": ""
         },
@@ -3869,7 +3872,7 @@
         },
         {
           "from": "1207",
-          "to": "57",
+          "to": "37",
           "label": ""
         },
         {
@@ -3892,12 +3895,12 @@
         },
         {
           "from": "1011",
-          "to": "39",
+          "to": "96",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "39",
+          "from": "96",
           "to": "1198",
           "label": "",
           "type": "edge"
@@ -3940,7 +3943,7 @@
         },
         {
           "from": "1214",
-          "to": "47",
+          "to": "101",
           "label": "",
           "type": "edge"
         },
@@ -4048,12 +4051,12 @@
         },
         {
           "from": "1227",
-          "to": "31",
+          "to": "64",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "31",
+          "from": "64",
           "to": "1228",
           "label": "",
           "type": "edge"
@@ -4210,12 +4213,12 @@
         },
         {
           "from": "1246",
-          "to": "41",
+          "to": "51",
           "label": "",
           "type": "edge"
         },
         {
-          "from": "41",
+          "from": "51",
           "to": "1247",
           "label": "",
           "type": "edge"
@@ -4433,7 +4436,7 @@
         },
         {
           "from": "1279",
-          "to": "42",
+          "to": "106",
           "label": "",
           "type": "edge"
         },
@@ -4877,7 +4880,7 @@
         },
         {
           "from": "1338",
-          "to": "43",
+          "to": "52",
           "label": "",
           "type": "edge"
         },
@@ -4967,7 +4970,7 @@
         },
         {
           "from": "1351",
-          "to": "37",
+          "to": "36",
           "label": "",
           "type": "edge"
         },
@@ -5049,13 +5052,13 @@
         },
         {
           "from": "1363",
-          "to": "36",
+          "to": "74",
           "label": "",
           "type": "edge"
         },
         {
           "from": "1364",
-          "to": "36",
+          "to": "74",
           "label": ""
         },
         {
@@ -5171,7 +5174,7 @@
         },
         {
           "from": "1379",
-          "to": "34",
+          "to": "33",
           "label": "",
           "type": "edge"
         },
@@ -5254,7 +5257,7 @@
         },
         {
           "from": "1390",
-          "to": "33",
+          "to": "76",
           "label": ""
         },
         {
@@ -5325,7 +5328,7 @@
         },
         {
           "from": "1399",
-          "to": "44",
+          "to": "34",
           "label": "",
           "type": "edge"
         },
@@ -5439,7 +5442,7 @@
         },
         {
           "from": "1416",
-          "to": "46",
+          "to": "107",
           "label": "",
           "type": "edge"
         },
@@ -5463,7 +5466,7 @@
         },
         {
           "from": "1419",
-          "to": "45",
+          "to": "42",
           "label": "",
           "type": "edge"
         }
