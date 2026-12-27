@@ -2765,8 +2765,10 @@
         {
           "from": "1060",
           "to": "1061",
-          "label": "",
-          "type": "edge"
+          "label": "G",
+          "type": "edge",
+          "reverseLabel": "g",
+          "ignoreLength": true
         },
         {
           "from": "1062",
