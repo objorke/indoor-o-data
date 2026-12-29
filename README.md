@@ -47,15 +47,15 @@ The content has **different owners**. Only a part of it is under the [MIT licens
 
 | Content | Where | License |
 |---|---|---|
-| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
-| Analysis data | Routes, lengths and difficulty in the training files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
-| Documentation | `docs/` and this file | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
-| Maps | The PDF inside the event files (`maps`) | Not MIT. The rights may belong to the club, organizer or mapmaker. |
-| Courses | `controls` and `courses` | Not MIT. The rights may belong to the club or organizer. |
-| Results | `splitResults` | Not MIT. The rights may belong to the club or organizer. |
-| Pictures | `eventImageUrl` in the event and training files | Not MIT. They can have other licenses. |
+| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
+| Analysis data | Routes, lengths and difficulty in the training files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
+| Documentation | `docs/` and this file | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
+| Maps | The PDF inside the event files (`maps`) | Unknown. The rights may belong to the club, organizer or mapmaker. |
+| Courses | `controls` and `courses` | Unknown. The rights may belong to the club or organizer. |
+| Results | `splitResults` | Unknown. The rights may belong to the club or organizer. |
+| Pictures | `eventImageUrl` in the event and training files | Unknown |
 
-For the parts that are not MIT, ask the club, organizer or owner before you publish them again or use them for anything else than trying the apps. `eventUrl` in each file leads to the event's web page.
+For the parts with an unknown license, ask the club, organizer or owner before you publish them again or use them for anything else than trying the apps. `eventUrl` in each file leads to the event's web page.
 
 Do you own something here and want it changed, credited or removed? Please [open an issue](https://github.com/objorke/indoor-o-data/issues).
 
