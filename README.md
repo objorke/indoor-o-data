@@ -43,13 +43,13 @@ Keep this in mind:
 
 ## License
 
-The content has **different owners**. Only a part of it is under the MIT license.
+The content has **different owners**. Only a part of it is under the [MIT license](LICENSE-MIT-graph-and-analysis.txt).
 
 | Content | Where | License |
 |---|---|---|
-| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [MIT](https://opensource.org/license/mit), © 2026 Øystein Bjørke |
-| Analysis data | Routes, lengths and difficulty in the training files | [MIT](https://opensource.org/license/mit), © 2026 Øystein Bjørke |
-| Documentation | `docs/` and this file | [MIT](https://opensource.org/license/mit), © 2026 Øystein Bjørke |
+| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
+| Analysis data | Routes, lengths and difficulty in the training files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
+| Documentation | `docs/` and this file | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 Øystein Bjørke |
 | Maps | The PDF inside the event files (`maps`) | Not MIT. The rights may belong to the club, organizer or mapmaker. |
 | Courses | `controls` and `courses` | Not MIT. The rights may belong to the club or organizer. |
 | Results | `splitResults` | Not MIT. The rights may belong to the club or organizer. |
