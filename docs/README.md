@@ -37,5 +37,5 @@ training/2026-03-08-Fossum-inne-o-training.json      do not edit by hand
 
 ## Tools
 
-- [Indoor-O Route Analysis](https://github.com/objorke/indoor-o-route-analysis) reads and writes event files.
+- [Indoor-O Route Analysis](https://github.com/objorke/indoor-o-analysis) reads and writes event files.
 - [Indoor-O Training](https://github.com/objorke/indoor-o-training) reads training files.

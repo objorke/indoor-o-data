@@ -2,7 +2,7 @@
 
 Example events from indoor orienteering, ready to open in two apps:
 
-- [Indoor-O Route Analysis](https://github.com/objorke/indoor-o-route-analysis), for planning and checking courses
+- [Indoor-O Route Analysis](https://github.com/objorke/indoor-o-analysis), for planning and checking courses
 - [Indoor-O Training](https://github.com/objorke/indoor-o-training), for practising route choice
 
 The data can also be a good source for research on indoor orienteering.
