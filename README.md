@@ -43,17 +43,21 @@ Keep this in mind:
 
 ## License
 
-The content has **different owners**. Only a part of it is under the [MIT license](LICENSE-MIT-graph-and-analysis.txt).
+The content has **different owners**. Only a part of it is free for any use, under [CC0 1.0](LICENSE-CC0-graph-and-analysis.txt).
 
 | Content | Where | License |
 |---|---|---|
-| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
-| Analysis data | Routes, lengths and difficulty in the training files | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
-| Documentation | `docs/` and this file | [MIT](LICENSE-MIT-graph-and-analysis.txt), © 2026 contributors |
+| Graph and floors | `vertices`, `edges` and `polygons` in the event files | [CC0 1.0](LICENSE-CC0-graph-and-analysis.txt) |
+| Analysis data | Routes, lengths and difficulty in the training files | [CC0 1.0](LICENSE-CC0-graph-and-analysis.txt) |
+| Documentation | `docs/` and this file | [CC0 1.0](LICENSE-CC0-graph-and-analysis.txt) |
 | Maps | The PDF inside the event files (`maps`) | Unknown. The rights may belong to the club, organizer or mapmaker. |
 | Courses | `controls` and `courses` | Unknown. The rights may belong to the club or organizer. |
 | Results | `splitResults` | Unknown. The rights may belong to the club or organizer. |
 | Pictures | `eventImageUrl` in the event and training files | Unknown |
+
+**CC0** means that the contributors give up their rights to these parts, as far as the law allows. You can copy, change and use them for anything, also commercially, without asking and without giving credit. We still appreciate a link to this repository, and in research a citation with the commit or date.
+
+The graphs and floors are drawn on top of the maps. CC0 covers only the contributors' work, not any rights the mapmaker may have.
 
 For the parts with an unknown license, ask the club, organizer or owner before you publish them again or use them for anything else than trying the apps. `eventUrl` in each file leads to the event's web page.
 
