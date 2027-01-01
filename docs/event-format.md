@@ -311,6 +311,7 @@ All have `id` and `kind` (strings). The rest depends on `kind`:
 | `legTime` | number | no | Seconds from the start of the leg |
 | `estimated` | boolean | no | `true`: the time is worked out by the app |
 | `videoTime` | number | no | Seconds from the start of the video when the runner is at this point |
+| `tags` | array of strings | no | The runner's own tags on the point, such as "Wrong turn" |
 
 ## Results
 
