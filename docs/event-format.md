@@ -297,7 +297,7 @@ All have `id` and `kind` (strings). The rest depends on `kind`:
 |---|---|---|---|
 | `id`, `name` | string | yes | |
 | `courseId` | string | yes | `id` of the course |
-| `legs` | object[] | yes | `fromControlId`, `toControlId` and `path` |
+| `legs` | object[] | yes | `fromControlId`, `toControlId`, `path` and, when there is one, `description`: free text about the leg, which can have line breaks |
 | `timestamp` | string | no | When it was made (ISO 8601) |
 
 `path[]` holds the points of the leg, from control to control. Points that follow each other are not always neighbours in the graph: take the shortest way between them.
