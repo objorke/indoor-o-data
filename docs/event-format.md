@@ -299,6 +299,7 @@ All have `id` and `kind` (strings). The rest depends on `kind`:
 | `courseId` | string | yes | `id` of the course |
 | `className` | string | no | The class the route was run in |
 | `description` | string | no | Free text about the whole route, which can have line breaks |
+| `video` | object | no | `filename`: name of a video of the run. The video itself is not in the file |
 | `legs` | object[] | yes | `fromControlId`, `toControlId`, `path` and, when there is one, `description`: free text about the leg, which can have line breaks |
 | `timestamp` | string | no | When it was made (ISO 8601) |
 
@@ -309,6 +310,7 @@ All have `id` and `kind` (strings). The rest depends on `kind`:
 | `nodeId` | string | yes | A vertex or control |
 | `legTime` | number | no | Seconds from the start of the leg |
 | `estimated` | boolean | no | `true`: the time is worked out by the app |
+| `videoTime` | number | no | Seconds from the start of the video when the runner is at this point |
 
 ## Results
 
