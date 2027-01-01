@@ -298,6 +298,7 @@ All have `id` and `kind` (strings). The rest depends on `kind`:
 | `id`, `name` | string | yes | |
 | `courseId` | string | yes | `id` of the course |
 | `className` | string | no | The class the route was run in |
+| `description` | string | no | Free text about the whole route, which can have line breaks |
 | `legs` | object[] | yes | `fromControlId`, `toControlId`, `path` and, when there is one, `description`: free text about the leg, which can have line breaks |
 | `timestamp` | string | no | When it was made (ISO 8601) |
 
